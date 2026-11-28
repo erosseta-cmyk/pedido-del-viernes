@@ -3294,7 +3294,7 @@
 "s": "P",
 "k": "Mani frambuesa kilo",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d3-23873",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-11-27"
+"updated": "2026-11-28"
 }
