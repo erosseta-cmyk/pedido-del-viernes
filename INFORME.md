@@ -1,14 +1,11 @@
-# Actualización 2026-11-30
+# Actualización 2026-12-02
 
-Productos visibles en el catálogo: **287**
+Productos visibles en el catálogo: **283**
 
 ## Ocultos por agotados o retirados
 
-- Pangasius filete (Bolsa de 1 kg) — Ártico Congelados
-
-## Volvieron a estar disponibles
-
-- Cuchufli bañado en chocolate (Bandeja de 50 unidades)
-- Cuchufli mixto chocolate (Bandeja de 50 unidades)
-- Gomitas bananas Docile (Por kilo, a granel)
+- Trufa (Bandeja de 60 unidades) — El Palomo
+- Gomitas bananas Docile (Por kilo, a granel) — El Palomo
+- Maní confitado capuccino (Por kilo, a granel) — El Palomo
+- Aceite maravilla Camilo Ferrón (Bidón de 10 L) — Ártico Congelados
 

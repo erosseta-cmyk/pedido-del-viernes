@@ -3125,7 +3125,7 @@
 "s": "P",
 "k": "Trufa 60 unidades x bandeja",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d3-bfa5b",
@@ -3177,7 +3177,7 @@
 "s": "P",
 "k": "Gomita bananas docile x kilo",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d3-5718c",
@@ -3268,7 +3268,7 @@
 "s": "P",
 "k": "Mani confitado capuccino kilo",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d3-361d2",
@@ -3528,7 +3528,7 @@
 "s": "A",
 "k": "Aceite maravilla Camilo Ferrón 10 L",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d1-731b2",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-11-30"
+"updated": "2026-12-02"
 }
