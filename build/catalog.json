@@ -388,7 +388,7 @@
 "sub": "Hamburguesas",
 "n": "Hamburguesa Big Pampa Verde",
 "u": "Unidad de 225 g",
-"pv": 2260,
+"pv": 2390,
 "cmp": null,
 "s": "A",
 "k": "Hamburguesa Big Pampa Verde 225 g",
@@ -3164,7 +3164,7 @@
 "s": "P",
 "k": "Datiles sin carozo x kilo",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d3-5589f",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-02"
+"updated": "2026-12-03"
 }

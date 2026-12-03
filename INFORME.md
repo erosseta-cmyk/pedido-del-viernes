@@ -1,11 +1,14 @@
-# Actualización 2026-12-02
+# Actualización 2026-12-03
 
-Productos visibles en el catálogo: **283**
+Productos visibles en el catálogo: **282**
+
+## Precios de venta actualizados
+
+| Producto | Antes | Ahora | Cambio proveedor |
+|---|---|---|---|
+| Hamburguesa Big Pampa Verde (Unidad de 225 g) | $2.260 | $2.390 | +5.6 % |
 
 ## Ocultos por agotados o retirados
 
-- Trufa (Bandeja de 60 unidades) — El Palomo
-- Gomitas bananas Docile (Por kilo, a granel) — El Palomo
-- Maní confitado capuccino (Por kilo, a granel) — El Palomo
-- Aceite maravilla Camilo Ferrón (Bidón de 10 L) — Ártico Congelados
+- Dátiles sin carozo (Por kilo, a granel) — El Palomo
 
