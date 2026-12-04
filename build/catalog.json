@@ -2332,7 +2332,7 @@
 "sub": "Para cocinar",
 "n": "Queso mozzarella Hacienda del Sur",
 "u": "Por kilo (pieza de 3,8 kg)",
-"pv": 8290,
+"pv": 9090,
 "cmp": null,
 "s": "R",
 "k": "Queso Mozzarella Hacienda del Sur 3,8 kg",
@@ -2462,7 +2462,7 @@
 "sub": "Para cocinar",
 "n": "Queso parmesano rallado La Vaquita",
 "u": "Envase de 1 kg",
-"pv": 20490,
+"pv": 19790,
 "cmp": null,
 "s": "R",
 "k": "Queso Parmesano Rallado La Vaquita 1 Kilo",
@@ -3125,7 +3125,7 @@
 "s": "P",
 "k": "Trufa 60 unidades x bandeja",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d3-bfa5b",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-03"
+"updated": "2026-12-04"
 }

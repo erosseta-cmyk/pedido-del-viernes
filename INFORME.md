@@ -1,14 +1,15 @@
-# Actualización 2026-12-03
+# Actualización 2026-12-04
 
-Productos visibles en el catálogo: **282**
+Productos visibles en el catálogo: **283**
 
 ## Precios de venta actualizados
 
 | Producto | Antes | Ahora | Cambio proveedor |
 |---|---|---|---|
-| Hamburguesa Big Pampa Verde (Unidad de 225 g) | $2.260 | $2.390 | +5.6 % |
+| Queso mozzarella Hacienda del Sur (Por kilo (pieza de 3,8 kg)) | $8.290 | $9.090 | +9.5 % |
+| Queso parmesano rallado La Vaquita (Envase de 1 kg) | $20.490 | $19.790 | -3.7 % |
 
-## Ocultos por agotados o retirados
+## Volvieron a estar disponibles
 
-- Dátiles sin carozo (Por kilo, a granel) — El Palomo
+- Trufa (Bandeja de 60 unidades)
 
