@@ -535,7 +535,7 @@
 "sub": "Vacuno",
 "n": "Carne molida Receta del Abuelo",
 "u": "Unidad de 250 g",
-"pv": 3190,
+"pv": 3390,
 "cmp": null,
 "s": "A",
 "k": "Carne molida Receta del Abuelo 250 g",
@@ -548,7 +548,7 @@
 "sub": "Vacuno",
 "n": "Carne molida Receta del Abuelo",
 "u": "Pack de 2 unidades de 250 g",
-"pv": 6090,
+"pv": 6390,
 "cmp": null,
 "s": "A",
 "k": "Carne molida Receta del Abuelo pack 2×250 g",
@@ -1241,12 +1241,12 @@
 "sub": "Frutas",
 "n": "Frambuesas enteras Minuto Verde",
 "u": "Bolsa de 1 kg",
-"pv": 11190,
+"pv": 11790,
 "cmp": null,
 "s": "A",
 "k": "Frambuesas enteras Minuto Verde 1 kg",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d1-f33a7",
@@ -1254,7 +1254,7 @@
 "sub": "Frutas",
 "n": "Frutillas enteras Minuto Verde",
 "u": "Bolsa de 1 kg",
-"pv": 5490,
+"pv": 5890,
 "cmp": {
 "sup": 6810,
 "txt": "Súper: 1 kg desde $6.810 (454 g a $3.090)",
@@ -1271,7 +1271,7 @@
 "sub": "Frutas",
 "n": "Mango cubo Green Farms",
 "u": "Bolsa de 1 kg",
-"pv": 6690,
+"pv": 7090,
 "cmp": null,
 "s": "A",
 "k": "Mango cubo Green Farms 1 kg",
@@ -1496,7 +1496,7 @@
 "sub": "Pulpas de fruta",
 "n": "Jugo de limón Minuto Verde",
 "u": "Bolsa de 1 kg",
-"pv": 4490,
+"pv": 4890,
 "cmp": null,
 "s": "A",
 "k": "Jugo de limón Minuto Verde 1 kg",
@@ -3385,7 +3385,7 @@
 "s": "P",
 "k": "Mani natural rojo kilo",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d3-899d9",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-04"
+"updated": "2026-12-05"
 }
