@@ -773,7 +773,7 @@
 "sub": "Pescados",
 "n": "Reineta filete",
 "u": "Por kilo",
-"pv": 10390,
+"pv": 10690,
 "cmp": null,
 "s": "R",
 "k": "Reineta Filete",
@@ -2956,7 +2956,7 @@
 "sub": "Almendras y nueces",
 "n": "Almendra entera",
 "u": "Por kilo, a granel",
-"pv": 13790,
+"pv": 15990,
 "cmp": {
 "sup": 14700,
 "txt": "Súper: $14.700 el kg (700 g a $10.290)",
@@ -3177,7 +3177,7 @@
 "s": "P",
 "k": "Gomita bananas docile x kilo",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d3-5718c",
@@ -3432,7 +3432,7 @@
 "sub": "Mix de frutos secos",
 "n": "Mix 4 frutos secos",
 "u": "Por kilo, a granel",
-"pv": 6990,
+"pv": 7190,
 "cmp": null,
 "s": "P",
 "k": "Mix 4 frutos x kilo",
@@ -3445,7 +3445,7 @@
 "sub": "Mix de frutos secos",
 "n": "Mix tropical frutos secos",
 "u": "Por kilo, a granel",
-"pv": 7490,
+"pv": 7690,
 "cmp": null,
 "s": "P",
 "k": "Mix tropical frutos secos x kilo",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-06"
+"updated": "2026-12-07"
 }
