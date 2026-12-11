@@ -1933,7 +1933,7 @@
 "on": false,
 "hold": {
 "m": 2990.0,
-"n": 1
+"n": 2
 }
 },
 {
@@ -3194,7 +3194,7 @@
 "s": "P",
 "k": "Pasas golden x kilo",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d3-99ad3",
@@ -4030,5 +4030,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-09"
+"updated": "2026-12-10"
 }
