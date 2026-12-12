@@ -1873,7 +1873,7 @@
 "sub": "Otras verduras",
 "n": "Pulpa de palta",
 "u": "Bolsa de 500 g",
-"pv": 3390,
+"pv": 3590,
 "cmp": null,
 "s": "R",
 "k": "Pulpa de Palta 500 grs",
@@ -1925,16 +1925,12 @@
 "sub": "Mezclas y ensaladas",
 "n": "Chapsui salteado Frutos del Maipo",
 "u": "Bolsa de 500 g",
-"pv": 2770,
+"pv": 4190,
 "cmp": null,
 "s": "R",
 "k": "Chapsui Salteado 500 g Frutos del Maipo",
 "kind": "price",
-"on": false,
-"hold": {
-"m": 2990.0,
-"n": 2
-}
+"on": true
 },
 {
 "id": "d2-a0a95",
@@ -1973,7 +1969,11 @@
 "s": "R",
 "k": "Ensalada Primavera Frutos del Maipo 500 g",
 "kind": "price",
-"on": true
+"on": false,
+"hold": {
+"m": 1990.0,
+"n": 1
+}
 },
 {
 "id": "d2-2f673",
@@ -4030,5 +4030,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-10"
+"updated": "2026-12-11"
 }

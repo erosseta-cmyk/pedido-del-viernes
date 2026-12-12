@@ -1,4 +1,4 @@
-# Actualización 2026-12-10
+# Actualización 2026-12-11
 
 Productos visibles en el catálogo: **281**
 
@@ -6,9 +6,12 @@ Productos visibles en el catálogo: **281**
 
 | Producto | Proveedor | Tu precio actual | Cambio proveedor |
 |---|---|---|---|
-| Chapsui salteado Frutos del Maipo (Bolsa de 500 g) | Río Maipo | $2.770 | +50 % |
+| Ensalada primavera Frutos del Maipo (Bolsa de 500 g) | Río Maipo | $1.950 | +25 % |
 
-## Ocultos por agotados o retirados
+## Precios de venta actualizados
 
-- Pasas Golden (Por kilo, a granel) — El Palomo
+| Producto | Antes | Ahora | Cambio proveedor |
+|---|---|---|---|
+| Pulpa de palta (Bolsa de 500 g) | $3.390 | $3.590 | +3.7 % |
+| Chapsui salteado Frutos del Maipo (Bolsa de 500 g) | $2.770 | $4.190 | +50.3 % |
 
