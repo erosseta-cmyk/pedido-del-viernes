@@ -1847,7 +1847,7 @@
 "sub": "Otras verduras",
 "n": "Champiñón laminado Minuto Verde",
 "u": "Bolsa de 1 kg",
-"pv": 3890,
+"pv": 4190,
 "cmp": null,
 "s": "A",
 "k": "Champiñón laminado Minuto Verde 1 kg",
@@ -1972,7 +1972,7 @@
 "on": false,
 "hold": {
 "m": 1990.0,
-"n": 1
+"n": 2
 }
 },
 {
@@ -2024,7 +2024,7 @@
 "sub": "Choclo",
 "n": "Choclo en trozo Minuto Verde",
 "u": "Bolsa de 1 kg",
-"pv": 3890,
+"pv": 4290,
 "cmp": null,
 "s": "A",
 "k": "Choclo en trozo Minuto Verde 1 kg",
@@ -4030,5 +4030,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-11"
+"updated": "2026-12-12"
 }

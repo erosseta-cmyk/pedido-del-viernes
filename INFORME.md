@@ -1,4 +1,4 @@
-# Actualización 2026-12-11
+# Actualización 2026-12-12
 
 Productos visibles en el catálogo: **281**
 
@@ -12,6 +12,6 @@ Productos visibles en el catálogo: **281**
 
 | Producto | Antes | Ahora | Cambio proveedor |
 |---|---|---|---|
-| Pulpa de palta (Bolsa de 500 g) | $3.390 | $3.590 | +3.7 % |
-| Chapsui salteado Frutos del Maipo (Bolsa de 500 g) | $2.770 | $4.190 | +50.3 % |
+| Champiñón laminado Minuto Verde (Bolsa de 1 kg) | $3.890 | $4.190 | +6.5 % |
+| Choclo en trozo Minuto Verde (Bolsa de 1 kg) | $3.890 | $4.290 | +8.1 % |
 
