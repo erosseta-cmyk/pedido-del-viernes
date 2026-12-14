@@ -1964,16 +1964,12 @@
 "sub": "Mezclas y ensaladas",
 "n": "Ensalada primavera Frutos del Maipo",
 "u": "Bolsa de 500 g",
-"pv": 1950,
+"pv": 2450,
 "cmp": null,
 "s": "R",
 "k": "Ensalada Primavera Frutos del Maipo 500 g",
 "kind": "price",
-"on": false,
-"hold": {
-"m": 1990.0,
-"n": 2
-}
+"on": true
 },
 {
 "id": "d2-2f673",
@@ -4030,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-12"
+"updated": "2026-12-13"
 }
