@@ -1,10 +1,9 @@
-# Actualización 2026-12-13
+# Actualización 2026-12-15
 
-Productos visibles en el catálogo: **282**
+Productos visibles en el catálogo: **284**
 
-## Precios de venta actualizados
+## Volvieron a estar disponibles
 
-| Producto | Antes | Ahora | Cambio proveedor |
-|---|---|---|---|
-| Ensalada primavera Frutos del Maipo (Bolsa de 500 g) | $1.950 | $2.450 | +25.2 % |
+- Dátiles sin carozo (Por kilo, a granel)
+- Pasas Golden (Por kilo, a granel)
 

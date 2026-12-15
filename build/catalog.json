@@ -3164,7 +3164,7 @@
 "s": "P",
 "k": "Datiles sin carozo x kilo",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d3-5589f",
@@ -3190,7 +3190,7 @@
 "s": "P",
 "k": "Pasas golden x kilo",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d3-99ad3",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-13"
+"updated": "2026-12-15"
 }
