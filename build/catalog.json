@@ -735,7 +735,7 @@
 "s": "A",
 "k": "Atún trozo 500 g",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d1-f8b6d",
@@ -765,7 +765,7 @@
 "s": "A",
 "k": "Pangasius filete 1 kg",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d2-43a31",
@@ -1276,7 +1276,7 @@
 "s": "A",
 "k": "Mango cubo Green Farms 1 kg",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d2-8a91a",
@@ -1644,7 +1644,7 @@
 "s": "A",
 "k": "Hamburguesa garbanzo Minuto Verde 100 g",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d1-2b9f5",
@@ -1657,7 +1657,7 @@
 "s": "A",
 "k": "Hamburguesa garbanzo Minuto Verde pack 5",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d1-7df77",
@@ -1670,7 +1670,7 @@
 "s": "A",
 "k": "Hamburguesa lentejas Minuto Verde 100 g",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d1-4a13c",
@@ -1683,7 +1683,7 @@
 "s": "A",
 "k": "Hamburguesa lentejas Minuto Verde pack 5",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d1-f0b2b",
@@ -3203,7 +3203,7 @@
 "s": "P",
 "k": "Gomita culebras acidas docile x kilo",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d3-49a4c",
@@ -3692,7 +3692,7 @@
 "sub": "Conservas",
 "n": "Tomate en tarro pelado Greta de Italia",
 "u": "Tarro",
-"pv": 7690,
+"pv": 7590,
 "cmp": null,
 "s": "R",
 "k": "Tomate en Tarro Pelado Greta de Italia",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-15"
+"updated": "2026-12-16"
 }
