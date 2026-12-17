@@ -1,24 +1,18 @@
-# Actualización 2026-12-16
+# Actualización 2026-12-17
 
-Productos visibles en el catálogo: **280**
+Productos visibles en el catálogo: **281**
 
 ## Precios de venta actualizados
 
 | Producto | Antes | Ahora | Cambio proveedor |
 |---|---|---|---|
-| Tomate en tarro pelado Greta de Italia (Tarro) | $7.690 | $7.590 | -1.5 % |
-
-## Ocultos por agotados o retirados
-
-- Mango cubo Green Farms (Bolsa de 1 kg) — Ártico Congelados
-- Hamburguesa garbanzo Minuto Verde (Unidad de 100 g) — Ártico Congelados
-- Hamburguesa garbanzo Minuto Verde (Pack de 5 unidades de 100 g) — Ártico Congelados
-- Hamburguesa lentejas Minuto Verde (Unidad de 100 g) — Ártico Congelados
-- Hamburguesa lentejas Minuto Verde (Pack de 5 unidades de 100 g) — Ártico Congelados
-- Gomitas culebras ácidas Docile (Por kilo, a granel) — El Palomo
+| Huevos súper especial blanco (Bandeja de 30 huevos) | $5.590 | $6.090 | +7.5 % |
+| Huevos súper especial blanco (Caja cerrada de 180 huevos) | $30.390 | $32.690 | +7.5 % |
+| Huevos súper especial color (Bandeja de 30 huevos) | $5.590 | $6.090 | +7.5 % |
+| Huevos súper especial color (Caja cerrada de 180 huevos) | $30.390 | $32.690 | +7.5 % |
+| Queso parmesano rallado La Vaquita (Envase de 1 kg) | $19.790 | $18.990 | -4.5 % |
 
 ## Volvieron a estar disponibles
 
-- Atún trozo (Bolsa de 500 g)
-- Pangasius filete (Bolsa de 1 kg)
+- Gomitas culebras ácidas Docile (Por kilo, a granel)
 

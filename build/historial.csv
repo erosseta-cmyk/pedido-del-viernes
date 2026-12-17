@@ -65,3 +65,8 @@ fecha,dia,distribuidora,producto,unidad,cambio_proveedor_pct,precio_venta_antes,
 2026-12-12,sábado,Río Maipo,"Ensalada primavera Frutos del Maipo","Bolsa de 500 g",+25.2,1950,1950,retenido
 2026-12-13,domingo,Río Maipo,"Ensalada primavera Frutos del Maipo","Bolsa de 500 g",+25.2,1950,2450,aplicado
 2026-12-16,miércoles,Río Maipo,"Tomate en tarro pelado Greta de Italia","Tarro",-1.5,7690,7590,aplicado
+2026-12-17,jueves,Río Maipo,"Huevos súper especial blanco","Bandeja de 30 huevos",+7.5,5590,6090,aplicado
+2026-12-17,jueves,Río Maipo,"Huevos súper especial blanco","Caja cerrada de 180 huevos",+7.5,30390,32690,aplicado
+2026-12-17,jueves,Río Maipo,"Huevos súper especial color","Bandeja de 30 huevos",+7.5,5590,6090,aplicado
+2026-12-17,jueves,Río Maipo,"Huevos súper especial color","Caja cerrada de 180 huevos",+7.5,30390,32690,aplicado
+2026-12-17,jueves,Río Maipo,"Queso parmesano rallado La Vaquita","Envase de 1 kg",-4.5,19790,18990,aplicado

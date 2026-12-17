@@ -65,7 +65,7 @@
 "sub": "Blancos",
 "n": "Huevos súper especial blanco",
 "u": "Bandeja de 30 huevos",
-"pv": 5590,
+"pv": 6090,
 "cmp": {
 "txt": "Calibre especial: el súper no lo tiene; su extra grande sale desde $293 c/u ($8.790 la bandeja de 30)",
 "d": "2026-10-27",
@@ -82,7 +82,7 @@
 "sub": "Blancos",
 "n": "Huevos súper especial blanco",
 "u": "Caja cerrada de 180 huevos",
-"pv": 30390,
+"pv": 32690,
 "cmp": null,
 "s": "R",
 "k": "Huevos Super Blanco Especial",
@@ -124,7 +124,7 @@
 "sub": "De color",
 "n": "Huevos súper especial color",
 "u": "Bandeja de 30 huevos",
-"pv": 5590,
+"pv": 6090,
 "cmp": {
 "txt": "Calibre especial: el súper no lo tiene; su extra grande sale desde $293 c/u ($8.790 la bandeja de 30)",
 "d": "2026-10-27",
@@ -141,7 +141,7 @@
 "sub": "De color",
 "n": "Huevos súper especial color",
 "u": "Caja cerrada de 180 huevos",
-"pv": 30390,
+"pv": 32690,
 "cmp": null,
 "s": "R",
 "k": "Huevos Super Color Especial",
@@ -2462,7 +2462,7 @@
 "sub": "Para cocinar",
 "n": "Queso parmesano rallado La Vaquita",
 "u": "Envase de 1 kg",
-"pv": 19790,
+"pv": 18990,
 "cmp": null,
 "s": "R",
 "k": "Queso Parmesano Rallado La Vaquita 1 Kilo",
@@ -3203,7 +3203,7 @@
 "s": "P",
 "k": "Gomita culebras acidas docile x kilo",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d3-49a4c",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-16"
+"updated": "2026-12-17"
 }
