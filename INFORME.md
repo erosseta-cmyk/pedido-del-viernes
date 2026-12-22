@@ -1,10 +1,16 @@
-# Actualización 2026-12-21
+# Actualización 2026-12-22
 
-Productos visibles en el catálogo: **281**
+Productos visibles en el catálogo: **284**
 
 ## Precios de venta actualizados
 
 | Producto | Antes | Ahora | Cambio proveedor |
 |---|---|---|---|
-| Queso parmesano La Paulina (Por kilo (pieza de 5,7 kg)) | $11.490 | $11.690 | +1.1 % |
+| Queso de cabra Don Humberto de Ovalle (Por kilo) | $13.090 | $13.890 | +5.5 % |
+
+## Volvieron a estar disponibles
+
+- Hamburguesa garbanzo Minuto Verde (Unidad de 100 g)
+- Hamburguesa garbanzo Minuto Verde (Pack de 5 unidades de 100 g)
+- Cocadas (Bandeja de 60 unidades)
 

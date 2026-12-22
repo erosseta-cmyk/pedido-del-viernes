@@ -1644,7 +1644,7 @@
 "s": "A",
 "k": "Hamburguesa garbanzo Minuto Verde 100 g",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d1-2b9f5",
@@ -1657,7 +1657,7 @@
 "s": "A",
 "k": "Hamburguesa garbanzo Minuto Verde pack 5",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d1-7df77",
@@ -2657,7 +2657,7 @@
 "sub": "Quesos en trozo",
 "n": "Queso de cabra Don Humberto de Ovalle",
 "u": "Por kilo",
-"pv": 13090,
+"pv": 13890,
 "cmp": null,
 "s": "R",
 "k": "Queso de Cabra Don Humberto de Ovalle",
@@ -3060,7 +3060,7 @@
 "s": "P",
 "k": "Cocadas 60 unds x bandeja",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d3-a8291",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-21"
+"updated": "2026-12-22"
 }
