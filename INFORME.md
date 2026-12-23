@@ -1,16 +1,11 @@
-# Actualización 2026-12-22
+# Actualización 2026-12-23
 
-Productos visibles en el catálogo: **284**
+Productos visibles en el catálogo: **280**
 
-## Precios de venta actualizados
+## Ocultos por agotados o retirados
 
-| Producto | Antes | Ahora | Cambio proveedor |
-|---|---|---|---|
-| Queso de cabra Don Humberto de Ovalle (Por kilo) | $13.090 | $13.890 | +5.5 % |
-
-## Volvieron a estar disponibles
-
-- Hamburguesa garbanzo Minuto Verde (Unidad de 100 g)
-- Hamburguesa garbanzo Minuto Verde (Pack de 5 unidades de 100 g)
-- Cocadas (Bandeja de 60 unidades)
+- Atún trozo (Bolsa de 500 g) — Ártico Congelados
+- Trucha filete sin piel (Por kilo) — Río Maipo
+- Frutillas enteras Minuto Verde (Bolsa de 1 kg) — Ártico Congelados
+- Papas duquesa Minuto Verde (Bolsa de 2,5 kg) — Ártico Congelados
 

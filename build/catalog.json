@@ -735,7 +735,7 @@
 "s": "A",
 "k": "Atún trozo 500 g",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d1-f8b6d",
@@ -843,7 +843,7 @@
 "s": "R",
 "k": "Trucha Filete sin Piel",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d1-4a9b8",
@@ -1263,7 +1263,7 @@
 "s": "A",
 "k": "Frutillas enteras Minuto Verde 1 kg",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d1-50ed2",
@@ -1354,7 +1354,7 @@
 "s": "A",
 "k": "Papas duquesa Minuto Verde 2,5 kg",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d2-2c1c8",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-22"
+"updated": "2026-12-23"
 }
