@@ -561,7 +561,7 @@
 "sub": "Vacuno",
 "n": "Carne molida Super Beef",
 "u": "Unidad de 250 g",
-"pv": 2770,
+"pv": 3090,
 "cmp": null,
 "s": "A",
 "k": "Carne molida Super Beef 250 g",
@@ -574,7 +574,7 @@
 "sub": "Vacuno",
 "n": "Carne molida Super Beef",
 "u": "Pack de 4 unidades de 250 g",
-"pv": 10390,
+"pv": 11690,
 "cmp": null,
 "s": "A",
 "k": "Carne molida Super Beef pack 4×250 g",
@@ -735,7 +735,7 @@
 "s": "A",
 "k": "Atún trozo 500 g",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d1-f8b6d",
@@ -1297,7 +1297,7 @@
 "sub": "Frutas",
 "n": "Mix berries Minuto Verde",
 "u": "Bolsa de 1 kg",
-"pv": 8690,
+"pv": 9190,
 "cmp": null,
 "s": "A",
 "k": "Mix berries Minuto Verde 1 kg",
@@ -1341,7 +1341,7 @@
 "s": "A",
 "k": "Papas duquesa Minuto Verde 1 kg",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d1-6a457",
@@ -1483,7 +1483,7 @@
 "sub": "Papas y acompañamientos",
 "n": "Papas rústicas Simplot",
 "u": "Bolsa de 2 kg",
-"pv": 6990,
+"pv": 7490,
 "cmp": null,
 "s": "A",
 "k": "Papas rústicas Simplot 2 kg",
@@ -3060,7 +3060,7 @@
 "s": "P",
 "k": "Cocadas 60 unds x bandeja",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d3-a8291",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-23"
+"updated": "2026-12-24"
 }
