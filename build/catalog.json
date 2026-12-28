@@ -3003,7 +3003,7 @@
 "sub": "Almendras y nueces",
 "n": "Pistacho salado",
 "u": "Por kilo, a granel",
-"pv": 21590,
+"pv": 22890,
 "cmp": null,
 "s": "P",
 "k": "Pistacho salado kilo",
@@ -3627,7 +3627,7 @@
 "sub": "Almendras y nueces",
 "n": "Nuez corte mariposa",
 "u": "Bolsa de 1 kg",
-"pv": 13390,
+"pv": 10890,
 "cmp": null,
 "s": "R",
 "k": "Nuez Corte Mariposa",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-27"
+"updated": "2026-12-28"
 }
