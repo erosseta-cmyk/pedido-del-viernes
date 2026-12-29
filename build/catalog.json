@@ -1341,7 +1341,7 @@
 "s": "A",
 "k": "Papas duquesa Minuto Verde 1 kg",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d1-6a457",
@@ -1380,7 +1380,7 @@
 "s": "R",
 "k": "Papas Pre Fritas Farm Frites 10 mm 2,5 kilos",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d2-af94a",
@@ -1393,7 +1393,7 @@
 "s": "R",
 "k": "Papas Pre Fritas Finas Minuto Verde 7mm 2,5 kg.",
 "kind": "price",
-"on": true
+"on": false
 },
 {
 "id": "d2-4d03c",
@@ -1891,7 +1891,7 @@
 "s": "A",
 "k": "Sofrito con ajo Minuto Verde 500 g",
 "kind": "price",
-"on": false
+"on": true
 },
 {
 "id": "d2-c3b82",
@@ -2384,7 +2384,7 @@
 "sub": "Para cocinar",
 "n": "Queso mozzarella vegano Mama Mozzas",
 "u": "Por kilo (pieza de 2,5 kg)",
-"pv": 6890,
+"pv": 7190,
 "cmp": null,
 "s": "R",
 "k": "Queso Mozzarella Vegano Mama Mozzas 2,5 kg",
@@ -3653,7 +3653,7 @@
 "sub": "Conservas",
 "n": "Palmitos enteros en tarro Doña Alicia",
 "u": "Tarro de 800 g",
-"pv": 5990,
+"pv": 7090,
 "cmp": null,
 "s": "R",
 "k": "Palmitos Enteros en Tarro Doña Alicia 800 g",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-28"
+"updated": "2026-12-29"
 }
