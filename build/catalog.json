@@ -799,7 +799,7 @@
 "sub": "Pescados",
 "n": "Salmón en trozo sin piel",
 "u": "Por kilo",
-"pv": 20190,
+"pv": 20790,
 "cmp": null,
 "s": "R",
 "k": "Salmón en Trozo sin Piel",
@@ -825,7 +825,7 @@
 "sub": "Pescados",
 "n": "Salmón filete sin piel",
 "u": "Por kilo",
-"pv": 18990,
+"pv": 22090,
 "cmp": null,
 "s": "R",
 "k": "Salmón Filete sin Piel",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2026-12-30"
+"updated": "2026-12-31"
 }
