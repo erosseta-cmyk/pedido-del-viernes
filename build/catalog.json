@@ -2003,7 +2003,7 @@
 "sub": "Mezclas y ensaladas",
 "n": "Mix vegetales Green Farm",
 "u": "Bolsa de 1 kg",
-"pv": 2870,
+"pv": 3000,
 "cmp": {
 "sup": 3380,
 "txt": "Súper: 1 kg desde $3.380 (500 g a $1.690)",
@@ -2033,7 +2033,7 @@
 "sub": "Choclo",
 "n": "Choclo grano dulce Green Farms",
 "u": "Bolsa de 1 kg",
-"pv": 2870,
+"pv": 3000,
 "cmp": null,
 "s": "A",
 "k": "Choclo grano dulce Green Farms 1 kg",
@@ -4026,5 +4026,5 @@
 "d3-05f87",
 "d3-3952d"
 ],
-"updated": "2027-01-01"
+"updated": "2027-01-02"
 }
